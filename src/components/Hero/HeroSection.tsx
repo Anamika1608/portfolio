@@ -43,10 +43,6 @@ export function HeroSection() {
         Open to backend and infra roles ·{" "}
         <a href="mailto:anamikaagg18@gmail.com" className="text-foreground underline underline-offset-4 decoration-subtle hover:decoration-foreground">
           Email
-        </a>{" "}
-        ·{" "}
-        <a href="/resume" target="_blank" rel="noopener noreferrer" className="text-foreground underline underline-offset-4 decoration-subtle hover:decoration-foreground">
-          Resume
         </a>
       </p>
     </header>
