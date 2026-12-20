@@ -1,0 +1,19 @@
+next.config.ts
+  s_fbe6aaec745744::t_313cac13c900d3 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "67e5fd44da5e8bd1a9cb09fdba49c18d61077d1e",
+  "prompts": {},
+  "sessions": {
+    "s_fbe6aaec745744": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f2bbe416-0282-498d-96f2-ac99223f6dde",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Anamika Aggarwal <anamikaagg18@gmail.com>"
+    }
+  }
+}
