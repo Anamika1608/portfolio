@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
       {
         source: "/resume",
         destination:
-          "https://drive.google.com/file/d/10RBQIKDTrnoFrqY7hBURRPXkbiRtfDye/view",
+          "https://drive.google.com/file/d/14n3JWZ49Kobl8LxK0Ic3rbZAFWx3KF7P/view",
         permanent: true,
       },
       {
